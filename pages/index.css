@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .gradient-border {
+    position: relative;
+    background: linear-gradient(#fff, #fff) padding-box,
+      linear-gradient(120deg, #3b82f6, #9333ea, #06b6d4) border-box;
+    border: 2px solid transparent;
+  }
+
+  .dark .gradient-border {
+    background: linear-gradient(#0f172a, #0f172a) padding-box,
+      linear-gradient(120deg, #3b82f6, #9333ea, #06b6d4) border-box;
+  }
+}
